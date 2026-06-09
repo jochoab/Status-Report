@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Project Status Report</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <style>
+    body {
+      font-family: sans-serif;
+      background: #f5f5f0;
+      padding: 2rem;
+      max-width: 680px;
+      margin: 0 auto;
+      color: #1a1a1a;
+    }
+    .status-card {
+      background: #ffffff;
+      border: 0.5px solid rgba(0,0,0,0.15);
+      border-radius: 12px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .icon-circle {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .badge {
+      font-size: 11px;
+      font-weight: 500;
+      padding: 3px 10px;
+      border-radius: 20px;
+      display: inline-block;
+      white-space: nowrap;
+    }
+    .step-label {
+      font-size: 13px;
+      color: #666;
+      margin: 0 0 3px;
+    }
+    .step-title {
+      font-size: 15px;
+      font-weight: 500;
+      color: #1a1a1a;
+      margin: 0;
+    }
+    .progress-bar-bg {
+      margin-top: 8px;
+      height: 4px;
+      background: #eeeeee;
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .progress-bar-fill {
+      height: 100%;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+
+  <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 6px;">
+    <span style="font-size: 18px; font-weight: 500;">Project status</span>
+    <span class="badge" style="background: #EAF3DE; color: #3B6D11;">On schedule</span>
+  </div>
+  <p style="font-size: 13px; color: #888; margin: 0 0 1.5rem;">Updated June 9, 2026</p>
+
+  <!-- Phase 1: Done -->
+  <div class="status-card">
+    <div class="icon-circle" style="background: #EAF3DE;">
+      <i class="fa-solid fa-check" style="font-size: 16px; color: #3B6D11;"></i>
+    </div>
+    <div style="flex: 1;">
+      <p class="step-label">Phase 1</p>
+      <p class="step-title">Design completed</p>
+    </div>
+    <span class="badge" style="background: #EAF3DE; color: #3B6D11;">Done</span>
+  </div>
+
+  <!-- Phase 2: In Progress -->
+  <div class="status-card">
+    <div class="icon-circle" style="background: #E6F1FB;">
+      <i class="fa-solid fa-screwdriver-wrench" style="font-size: 16px; color: #185FA5;"></i>
+    </div>
+    <div style="flex: 1;">
+      <p class="step-label">Phase 2</p>
+      <p class="step-title">Equipment commissioning &amp; bench testing</p>
+      <div class="progress-bar-bg">
+        <div class="progress-bar-fill" style="width: 60%; background: #378ADD;"></div>
+      </div>
+    </div>
+    <span class="badge" style="background: #E6F1FB; color: #185FA5;">In progress</span>
+  </div>
+
+  <!-- Phase 3: In Progress -->
+  <div class="status-card">
+    <div class="icon-circle" style="background: #E6F1FB;">
+      <i class="fa-solid fa-file-lines" style="font-size: 16px; color: #185FA5;"></i>
+    </div>
+    <div style="flex: 1;">
+      <p class="step-label">Phase 3</p>
+      <p class="step-title">Building permit</p>
+      <div class="progress-bar-bg">
+        <div class="progress-bar-fill" style="width: 40%; background: #378ADD;"></div>
+      </div>
+    </div>
+    <span class="badge" style="background: #E6F1FB; color: #185FA5;">In progress</span>
+  </div>
+
+  <!-- Phase 4: Upcoming -->
+  <div class="status-card">
+    <div class="icon-circle" style="background: #FAEEDA;">
+      <i class="fa-solid fa-calendar-days" style="font-size: 16px; color: #854F0B;"></i>
+    </div>
+    <div style="flex: 1;">
+      <p class="step-label">Phase 4</p>
+      <p class="step-title">Construction start</p>
+    </div>
+    <span class="badge" style="background: #FAEEDA; color: #854F0B;">June 29</span>
+  </div>
+
+</body>
+</html>
